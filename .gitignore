@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+node_modules/
+.next/
+dist/
+coverage/
+backend/database/app.db
+backend/storage/uploads/*
+!backend/storage/uploads/.gitkeep
+.env
+
